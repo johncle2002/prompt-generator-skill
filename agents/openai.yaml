@@ -1,0 +1,4 @@
+interface:
+  display_name: "指令生成"
+  short_description: "把混合討論整理成 ChatGPT 與 Google Flow 可直接執行的生成指令"
+  default_prompt: "Use $production-prompt to turn my mixed design or video notes into production-ready prompts for ChatGPT or Google Flow."
